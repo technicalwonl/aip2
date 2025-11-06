@@ -22,7 +22,7 @@ export function GPSMonitor({ onLocationUpdate }: GPSMonitorProps) {
 
   const fallbackRegions = [
     { id: "punjab", name: "Punjab" },
-    { id: "maharashtra", name: "Maharashtra" },
+    { id: "telangana", name: "Telangana" },
     { id: "karnataka", name: "Karnataka" },
     { id: "tamil-nadu", name: "Tamil Nadu" },
     { id: "uttar-pradesh", name: "Uttar Pradesh" },
